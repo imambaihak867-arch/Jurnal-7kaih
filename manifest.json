@@ -1,0 +1,23 @@
+{
+  "name": "Jurnal Digital 7 KAIH - SDN 2 Terantang",
+  "short_name": "7 KAIH SDN2T",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#F4F8FD",
+  "theme_color": "#2563EB",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
